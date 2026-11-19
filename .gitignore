@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Data directories (CRITICAL: large PDFs, ZIPs, raw data)
+data/
+*.zip
+*.pdf
+*.csv
+
+# Logs & temporary files
+*.log
+logs/
+.DS_Store
+.vscode/
+.idea/
+
