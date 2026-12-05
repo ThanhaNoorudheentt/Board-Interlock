@@ -17,6 +17,9 @@ data/
 # Logs & temporary files
 *.log
 logs/
+outputs/
+gephi/
+report_assets/
 .DS_Store
 .vscode/
 .idea/
